@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      style="display: block; position: absolute"
+      width="0"
+      height="0"
+    >
+      <defs>
+        <clipPath id="banner" clipPathUnits="objectBoundingBox">
+          <path
+            d="M0.0467,0H0.7552A0.0483,0.0437,0,0,1,0.8034,0.0437V0.0437A0.0483,0.0437,0,0,0,0.8517,0.0875H0.9517A0.0483,0.0437,0,0,1,1,0.1313V0.9577A0.0467,0.0423,0,0,1,0.9533,1H0.2069A0.0345,0.0313,0,0,1,0.1724,0.9688V0.9531A0.0345,0.0313,0,0,0,0.1379,0.9219H0.0345A0.0345,0.0313,0,0,1,0,0.8906V0.0423A0.0467,0.0423,0,0,1,0.0467,0Z"
+          />
+        </clipPath>
+      </defs>
+    </svg>
+
+    <header>
+      <div class="logo">
+        <img src="images/pain.png" alt="" />
+      </div>
+      <div class="nav-bi">
+        <label for="menu-bar"><i class="fa fa-bars"></i></label>
+      </div>
+      <input type="checkbox" id="menu-bar" />
+
+      <ul class="nav-links">
+        <label for="menu-bar">
+          <i class="fa-solid fa-xmark"></i>
+        </label>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Preachers">Preachers</a></li>
+        <li><a href="#Programs">Programs</a></li>
+        <li><a href="#Contacts">Contacts</a></li>
+      </ul>
+    </header>
+    <section id="Home">
+      <div class="banner">
+        <div class="content">
+          <span class="eye">Une communauté de foi</span>
+          <h1>Pain du Ciel là où la foi nourrit les coeurs</h1>
+          <p>Soyez le bienvenue dans notre communauté evangelique!</p>
+          <div class="low">
+            <button class="btn">Rejoignez-nous</button>
+          </div>
+        </div>
+        <div class="photo">
+          <img src="images/past2.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+    <section id="About">
+      <div class="about-heading">
+        <h2>Qui sommes-nous?</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-visual scroll-animate-left">
+          <img
+            src="images/man1.jpg"
+            alt="Pasteur au cœur de la communauté Pain du Ciel"
+          />
+        </div>
+
+        <div class="about-copy scroll-animate-up">
+          <p class="about-lead">
+            Pain du Ciel est une communauté chrétienne ouverte à tous, fondée
+            sur la foi en Jésus-Christ.
+          </p>
+          <p>
+            Fondée Le 30 juin 2011, Pain du Ciel est une communauté chrétienne
+            qui se consacre à la diffusion de l'Évangile et à l'édification
+            spirituelle de ses membres. Nous croyons en l'importance de la foi,
+            de la prière et de l'amour fraternel
+          </p>
+
+          <div class="about-values">
+            <article>
+              <span class="value-number">01</span>
+              <div>
+                <h3>Notre foi</h3>
+                <p>Christ au centre, la Bible comme fondement.</p>
+              </div>
+            </article>
+            <article>
+              <span class="value-number">02</span>
+              <div>
+                <h3>Notre mission</h3>
+                <p>Aimer, servir et porter l’espérance ensemble.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="Preachers">
+      <div class="legal">
+        <h2>Nos prédicateurs</h2>
+      </div>
+      <div class="cards tab">
+        <div class="animation-img">
+          <img src="images/past.jpg" alt="" />
+          <div class="name">Apôtre sylvain otaka</div>
+        </div>
+
+        <div class="animation-img">
+          <img src="images/bob.jpg" alt="" />
+          <div class="name">Pasteur bob</div>
+        </div>
+        <div class="animation-img">
+          <img src="images/man2.jpg" alt="" />
+          <div class="name">Frère manacé kiala</div>
+        </div>
+        <div class="animation-img">
+          <img src="images/nath.jpg" alt="" />
+          <div class="name">Frère nathan</div>
+        </div>
+        <div class="animation-img">
+          <img src="images/dieu.jpg" alt="" />
+          <div class="name">Pasteur dieudonné</div>
+        </div>
+        <div class="animation-img">
+          <img src="images/rab.jpg" alt="" />
+          <div class="name">Frère rabi</div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="Programs"
+      class="programs-section"
+      aria-labelledby="programs-title"
+    >
+      <div class="programs-container">
+        <div class="programs-heading">
+          <div>
+            <span class="programs-label">Une semaine de rencontres</span>
+            <h2 id="programs-title">Grandir ensemble,<br />chaque jour</h2>
+          </div>
+          <p>
+            Des temps de prière, d’enseignement et de communion pour nourrir
+            notre foi et avancer ensemble.
+          </p>
+        </div>
+
+        <div class="programs-layout">
+          <aside class="programs-aside">
+            <span class="programs-aside-mark" aria-hidden="true">✳</span>
+            <p>Un même cœur.<br />Des rendez-vous pour se retrouver.</p>
+            <span class="programs-aside-caption">Lundi — dimanche</span>
+          </aside>
+
+          <ol
+            class="program-timeline"
+            aria-label="Les rendez-vous de la semaine"
+          >
+            <li class="program-event">
+              <article class="program-event-card">
+                <div class="program-event-top">
+                  <span class="program-event-day">Lundi</span>
+                  <span class="program-event-time"
+                    ><i class="fa-regular fa-clock" aria-hidden="true"></i>17 h
+                    00 – 19 h 30</span
+                  >
+                </div>
+                <div class="program-event-body">
+                  <span class="program-event-icon" aria-hidden="true"
+                    ><i class="fa-solid fa-hands-praying"></i
+                  ></span>
+                  <div>
+                    <h3>Prière d’intercession</h3>
+                    <p>
+                      Un temps pour prier ensemble et confier nos besoins à
+                      Dieu.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li class="program-event">
+              <article class="program-event-card">
+                <div class="program-event-top">
+                  <span class="program-event-day">Mercredi</span>
+                  <span class="program-event-time"
+                    ><i class="fa-regular fa-clock" aria-hidden="true"></i>17 h
+                    00 – 19 h 30</span
+                  >
+                </div>
+                <div class="program-event-body">
+                  <span class="program-event-icon" aria-hidden="true"
+                    ><i class="fa-solid fa-dove"></i
+                  ></span>
+                  <div>
+                    <h3>Prière de combat</h3>
+                    <p>
+                      Un rendez-vous pour fortifier sa foi et avancer ensemble.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li class="program-event">
+              <article class="program-event-card">
+                <div class="program-event-top">
+                  <span class="program-event-day">Vendredi</span>
+                  <span class="program-event-time"
+                    ><i class="fa-regular fa-clock" aria-hidden="true"></i>17 h
+                    00 – 19 h 30</span
+                  >
+                </div>
+                <div class="program-event-body">
+                  <span class="program-event-icon" aria-hidden="true"
+                    ><i class="fa-solid fa-book-open"></i
+                  ></span>
+                  <div>
+                    <h3>Culte d’enseignement</h3>
+                    <p>
+                      Un moment pour approfondir les Écritures et grandir dans
+                      la foi.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </li>
+
+            <li class="program-event program-event--featured">
+              <article class="program-event-card">
+                <div class="program-event-top">
+                  <span class="program-event-day"
+                    >Dimanche
+                    <span class="program-event-featured-label"
+                      >Le rendez-vous de la semaine</span
+                    ></span
+                  >
+                  <span class="program-event-time"
+                    ><i class="fa-regular fa-clock" aria-hidden="true"></i>8 h
+                    30 – 11 h 30</span
+                  >
+                </div>
+                <div class="program-event-body">
+                  <span class="program-event-icon" aria-hidden="true"
+                    ><i class="fa-solid fa-church"></i
+                  ></span>
+                  <div>
+                    <h3>Le culte du dimanche</h3>
+                    <p>
+                      Un moment pour louer, écouter la Parole et partager la
+                      joie d’être réunis.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ol>
+        </div>
+
+        <div class="program-anniversary">
+          <span class="program-anniversary-date"
+            ><span>À noter</span>30 juin</span
+          >
+          <p>
+            <strong>Anniversaire de l’Église</strong>
+            <span>
+              Nous célébrons ensemble la fondation de Pain du Ciel en 2011.
+            </span>
+          </p>
+          <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+        </div>
+      </div>
+    </section>
+
+    <section id="Contacts" aria-labelledby="contact-title">
+      <div class="contact-container">
+        <div class="contact-heading">
+          <div>
+            <span class="contact-eyebrow">Église Pain du Ciel</span>
+            <h2 id="contact-title">Parlons <span>ensemble</span></h2>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div class="contact-intro">
+              <span class="contact-kicker"
+                >Nous trouver &amp; nous joindre</span
+              >
+              <h3>Un premier pas, une belle rencontre.</h3>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-detail contact-address">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <div class="contact-detail-copy">
+                  <span class="contact-detail-label">Notre adresse</span>
+                  <address>Av/Nganga n°21, Q/Musey<br />C/Ngaliema</address>
+                  <a
+                    class="contact-directions"
+                    href="https://www.google.com/maps/search/?api=1&query=Av%2FNganga%20n%C2%B021%2C%20Q%2FMusey%2C%20C%2FNgaliema"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Voir l’itinéraire
+                    <i
+                      class="fa-solid fa-arrow-up-right-from-square"
+                      aria-hidden="true"
+                    ></i>
+                  </a>
+                </div>
+              </div>
+
+              <a class="contact-detail" href="tel:+243982164959">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </span>
+                <span class="contact-detail-copy">
+                  <span class="contact-detail-label">Téléphone</span>
+                  <strong>+243 813796702</strong>
+                </span>
+                <i
+                  class="fa-solid fa-arrow-right contact-detail-arrow"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+
+            <p class="contact-note">
+              <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              Nous serons ravis de faire votre connaissance.
+            </p>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="contact-form-heading">
+              <span class="contact-kicker">Écrivez-nous</span>
+              <h3>Comment pouvons-nous vous aider ?</h3>
+              <p>Envoyez-nous un message, nous vous répondrons avec plaisir.</p>
+            </div>
+
+            <div class="contact-form-fields">
+              <label>
+                <span>Votre nom</span>
+                <input
+                  type="text"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Nom et prénom"
+                  required
+                />
+              </label>
+              <label>
+                <span>Votre adresse email</span>
+                <input
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="vous@exemple.com"
+                  required
+                />
+              </label>
+              <label class="contact-message-field">
+                <span>Votre message</span>
+                <textarea
+                  name="message"
+                  rows="5"
+                  placeholder="Écrivez votre message ici..."
+                  required
+                ></textarea>
+              </label>
+            </div>
+
+            <button class="contact-submit" type="submit">
+              <span>Préparer mon email</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <p class="contact-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
